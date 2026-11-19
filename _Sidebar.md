@@ -5,7 +5,9 @@
 - [[Environment Variables|Environment-Variables]]
 - [[Miner Setup|Miner-Setup]]
 - [[Discord Bot Setup|Discord-Bot-Setup]]
+- [[Telegram & ntfy Alerts|Notifications-Telegram-and-ntfy]]
 - [[API & Monitoring|API-and-Monitoring]]
+- [[Security & Architecture|Security-and-Architecture]]
 
 ---
 

@@ -7,7 +7,7 @@
 ## 🌐 Live Public Pool
 - **Dashboard:** [https://hashsolo.goover.dev](https://hashsolo.goover.dev)
 - **Stratum V1:** `stratum+tcp://hashsolo.goover.dev:3333` (Password: `x`)
-- **Fee:** `0% FEE` below `50 TH/s` (optional `1.5%` dev fee `>= 50 TH/s` when `DEV_FEE_ADDRESS` is configured)
+- **Fee:** `0% FEE < 50 TH/s` (optional `1.5%` dev fee `>= 50 TH/s` when `DEV_FEE_ADDRESS` is configured; `0% FEE` everywhere when unset)
 
 ---
 
@@ -23,7 +23,9 @@
 
 ## 📚 Documentation Pages
 - [[Dokploy Deployment|Dokploy-Deployment]] — Self-host the full stack in minutes
-- [[Environment Variables|Environment-Variables]] — Complete reference for backend, UI, and footer configuration
+- [[Environment Variables|Environment-Variables]] — Complete reference for every backend, UI, and footer ENV
 - [[Miner Setup|Miner-Setup]] — Bitaxe / ESP-Miner, NMMiner, NerdMiner v2, and ASIC setup notes
 - [[Discord Bot Setup|Discord-Bot-Setup]] — Components V2 slash commands, PNG charts, and live alerts
+- [[Telegram & ntfy Alerts|Notifications-Telegram-and-ntfy]] — Telegram bot commands and ntfy push notifications
 - [[API & Monitoring|API-and-Monitoring]] — REST endpoints and Prometheus metrics
+- [[Security & Architecture|Security-and-Architecture]] — Hardening, cluster mode, SQLite WAL, and upstream fixes
