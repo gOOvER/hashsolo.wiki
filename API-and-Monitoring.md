@@ -11,8 +11,8 @@
 | `GET /api/info/chart` | 24h pool hashrate chart points (10-minute buckets) |
 | `GET /api/node/status` | Live `bitcoind` status (`reachable`, `ready`, `chain`, `blocks`, `headers`, `verificationProgress`, `initialBlockDownload`, `pruned`, `sizeOnDisk`, `connections`) |
 | `GET /api/network` | Bitcoin network mining info (`blocks`, `difficulty`, `networkhashps`) |
-| `GET /api/client/:address` | Workers, best difficulty, and session count for a BTC address |
-| `GET /api/metrics` | Prometheus text exposition metrics |
+| `GET /api/client/:address` | Workers, best difficulty, session count, and rejected share breakdown (`rejectedLowDiff`, `rejectedStaleJob`, `rejectedDuplicate`) for a BTC address |
+| `GET /api/metrics` | Prometheus text exposition metrics (importable Grafana dashboard: `full-setup/grafana-dashboard.json`) |
 
 ---
 

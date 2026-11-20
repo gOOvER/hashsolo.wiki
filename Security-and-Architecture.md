@@ -9,8 +9,9 @@
   - 60-second startup hashrate warmup smoothing in `StratumV1ClientStatistics` (`previousShares === 0`) to prevent early-share spikes.
   - Graceful `getblocktemplate` error handling during Initial Block Download (IBD) or RPC timeouts (no unhandled rejections or miner disconnects).
 - **Clean Session Lifecycle:**
+  - TCP keep-alive (`30s`) and idle socket timeout (`180s`) on Stratum connections to detect half-open ESP32/Wi-Fi drops.
   - Startup soft-delete (`clientService.deleteAll()`) clears leftover sessions from a previous container process while preserving historical statistics and high scores.
-  - Dead-client sweep runs every **60 seconds** (`killDeadClients()`) for dropped half-open TCP sockets.
+  - Dead-client sweep runs every **60 seconds** with a **2-minute** stale threshold (`killDeadClients()`).
 - **SQLite WAL Mode:** `PRAGMA synchronous = NORMAL` + `PRAGMA optimize;` after periodic statistics cleanup.
 - **Rejected Share Breakdown:** Tracks `rejectedLowDiff`, `rejectedStaleJob`, and `rejectedDuplicate` per session.
 
