@@ -1,7 +1,9 @@
 # ⛏️ Miner Setup Guide
 
 ## General Connection Details
-- **Stratum V1 URL:** `stratum+tcp://hashsolo.goover.dev:3333` (or your self-hosted domain)
+- **Stratum V1 (TCP):** `stratum+tcp://stratum.goover.dev:3333` (or your self-hosted domain)
+- **Stratum V1 + TLS (optional):** `stratum+tls://stratum.goover.dev:4333`
+- **Stratum V2 (optional, Braiins OS / SV2):** `stratum2+tcp://stratum.goover.dev:23330` (use the **Authority Public Key** shown on the pool landing page / `/api/info`)
 - **Password:** `x`
 
 ---

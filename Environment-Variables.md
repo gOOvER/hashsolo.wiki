@@ -13,6 +13,19 @@
 | `CORS_ORIGIN` | _(unset)_ | Optional allowed CORS origin(s) for API requests |
 | `STRATUM_PORT` | `3333` | Stratum V1 TCP port |
 
+### Optional Stratum V1 TLS & Stratum V2
+| Variable | Default | Description |
+| :--- | :--- | :--- |
+| `STRATUM_TLS_ENABLED` | `false` | Enable native TLS listener on `hashsolo` (`false` when Traefik terminates TLS) |
+| `STRATUM_TLS_PORT` | `4333` | Stratum V1 TLS port |
+| `STRATUM_TLS_CERT_PATH` | _(empty)_ | Path to PEM certificate (`fullchain.pem`) when `STRATUM_TLS_ENABLED=true` |
+| `STRATUM_TLS_KEY_PATH` | _(empty)_ | Path to PEM private key (`privkey.pem`) when `STRATUM_TLS_ENABLED=true` |
+| `STRATUM_TLS_CA_PATH` | _(empty)_ | Optional PEM CA chain path |
+| `STRATUM_V2_ENABLED` | `false` | Enable native Stratum V2 (`Noise_NX_Secp256k1+EllSwift_ChaChaPoly_SHA256`) listener |
+| `STRATUM_V2_PORT` | `23330` | Stratum V2 TCP port |
+| `STRATUM_V2_AUTHORITY_PRIVKEY` | _(empty)_ | Optional fixed 32-byte hex private key for SV2 Authority identity |
+| `STRATUM_V2_AUTHORITY_KEY_PATH` | `./DB/sv2-authority.key` | Persistent path where an auto-generated SV2 Authority key is stored |
+
 ### Stratum Tuning & Anti-Abuse
 | Variable | Default | Description |
 | :--- | :--- | :--- |
@@ -67,6 +80,8 @@
 | `API_UPSTREAM` | `hashsolo:3334` | Internal backend upstream for Caddy `/api/*` reverse proxy |
 | `PUBLIC_POOL_API_URL` | _(empty)_ | Optional external API base URL (empty = same origin) |
 | `PUBLIC_POOL_STRATUM_URL` | — | Stratum host:port displayed in UI & Quick Setup modal |
+| `PUBLIC_POOL_SECURE_STRATUM_URL` | _(empty)_ | Optional Stratum V1 TLS `host:port` (hidden in UI unless set) |
+| `PUBLIC_POOL_STRATUM_V2_URL` | _(empty)_ | Optional Stratum V2 `host:port` (hidden in UI unless set; pairs with `sv2.poolAuthorityPublicKey` from `/api/info`) |
 | `LOGLEVEL` | `INFO` | Caddy access/process log level |
 | `LOGFORMAT` | `json` | Caddy log format (`json` / `console`) |
 | `DONATION_BTC_ADDRESS` | `bc1qt6wec64n3gnrhclp4vfckyvr8h27tmqswy28gc` | Footer BTC address (`none` to hide) |
