@@ -23,6 +23,7 @@
 
 ## 📚 Documentation Pages
 - [[Dokploy Deployment|Dokploy-Deployment]] — Self-host the full stack in minutes
+- [[Full Setup (Docker Compose)|Full-Setup]] — Standalone Mainnet, Testnet, and Regtest Compose stacks
 - [[Environment Variables|Environment-Variables]] — Complete reference for every backend, UI, and footer ENV
 - [[Miner Setup|Miner-Setup]] — Bitaxe / ESP-Miner, NMMiner, NerdMiner v2, and ASIC setup notes
 - [[Discord Bot Setup|Discord-Bot-Setup]] — Components V2 slash commands, PNG charts, and live alerts

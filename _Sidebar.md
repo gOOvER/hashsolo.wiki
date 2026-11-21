@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Dokploy Deployment|Dokploy-Deployment]]
+- [[Full Setup (Docker Compose)|Full-Setup]]
 - [[Environment Variables|Environment-Variables]]
 - [[Miner Setup|Miner-Setup]]
 - [[Discord Bot Setup|Discord-Bot-Setup]]
