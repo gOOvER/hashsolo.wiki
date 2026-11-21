@@ -15,4 +15,4 @@ The recommended way to self-host **HashSolo** is via **[gOOvER/hashsolo-dokploy]
 4. Route your web domain (HTTPS) to `hashsolo-ui` port `80` and expose TCP port `3333` on `hashsolo` for Stratum miners.
 5. Deploy — while `bitcoind` completes Initial Block Download (IBD), the UI displays live sync progress (`Blocks / Headers`, `%`, P2P peers, and disk size) via `/api/node/status`.
 
-> **Tip:** Both `ghcr.io/goover/hashsolo:latest` and `ghcr.io/goover/hashsolo-ui:latest` use `pull_policy: always` and native `linux/amd64` images. Versioned tags such as `:1.0.0` are also published on releases.
+> **Tip:** Both `ghcr.io/goover/hashsolo:latest` and `ghcr.io/goover/hashsolo-ui:latest` use `pull_policy: always` and native multi-arch (`linux/amd64` & `linux/arm64`) images. Versioned tags such as `:1.1.0` are also published on releases.

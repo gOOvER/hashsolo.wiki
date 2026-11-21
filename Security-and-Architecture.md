@@ -2,7 +2,8 @@
 
 ## Hardening & Reliability Improvements
 - **Modern Dependencies:** Node.js `26`, NestJS `12`, TypeORM `1.x` + `better-sqlite3`, `bitcoinjs-lib` `7`, Angular `22`, PrimeNG `22` — zero stale legacy runtime dependencies.
-- **Non-Root Docker Images:** Both `hashsolo` (`node` user) and `hashsolo-ui` run unprivileged, scanned with Trivy on every push.
+- **Non-Root Multi-Arch Docker Images:** Both `hashsolo` (`node` user, lean `npm prune --omit=dev` + `NODE_COMPILE_CACHE`) and `hashsolo-ui` are built natively for `linux/amd64` & `linux/arm64` (without QEMU) and scanned with Trivy on every push.
+- **Node.js 26 Optimizations:** `ES2024` compilation target, one-shot `crypto.hash('sha256', ...)` on the `mining.submit` hot path, and native `fetch()` + `AbortSignal.timeout()`.
 - **Stratum Hot-Path Protection:**
   - Buffer overflow guard (`MAX_BUFFER_BYTES`) and optional socket backpressure.
   - Synchronous `mining.submit` parser/validator and pre-cached Merkle branches.
